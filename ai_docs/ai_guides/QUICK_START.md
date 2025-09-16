@@ -81,7 +81,7 @@ Building a new minimum viable product follows a structured flow. Here's the comp
 /project_charter "Building a customer support automation platform for small businesses"
 ```
 
-The AI will engage you in consultation about business objectives, target market, success metrics, and constraints. This creates `ai_docs/context/core_docs/project_charter.md`.
+The AI will engage you in consultation about business objectives, target market, success metrics, and constraints. This creates `ai_docs/context/project_docs/project_charter.md`.
 
 #### Step 2: Detail Requirements
 
@@ -89,7 +89,7 @@ The AI will engage you in consultation about business objectives, target market,
 /prd "Based on the project charter, create detailed product requirements"
 ```
 
-Building on the charter, the AI helps define user personas, user journeys, functional requirements, and acceptance criteria. This creates `ai_docs/context/core_docs/prd.md`.
+Building on the charter, the AI helps define user personas, user journeys, functional requirements, and acceptance criteria. This creates `ai_docs/context/project_docs/prd.md`.
 
 #### Step 3: Design Architecture
 
@@ -97,7 +97,7 @@ Building on the charter, the AI helps define user personas, user journeys, funct
 /architecture_design "Design system architecture for the requirements in the PRD"
 ```
 
-The AI consults on technical architecture, helping you make decisions about system topology, technology stack, and integration patterns. This creates `ai_docs/context/core_docs/add.md`.
+The AI consults on technical architecture, helping you make decisions about system topology, technology stack, and integration patterns. This creates `ai_docs/context/project_docs/add.md`.
 
 #### Step 4: Break Down Work
 
@@ -105,7 +105,7 @@ The AI consults on technical architecture, helping you make decisions about syst
 /wbs "Create work breakdown structure from the architecture design"
 ```
 
-Transform architecture into actionable tasks with complexity ratings and dependencies. This creates `ai_docs/context/core_docs/wbs.md`.
+Transform architecture into actionable tasks with complexity ratings and dependencies. This creates `ai_docs/context/project_docs/wbs.md`.
 
 #### Step 5: Development Loop
 
@@ -126,8 +126,8 @@ When adding new functionality to an existing system, you need targeted specifica
 
 ```bash
 # Read existing documentation
-cat ai_docs/context/core_docs/prd.md
-cat ai_docs/context/core_docs/wbs.md
+cat ai_docs/context/project_docs/prd.md
+cat ai_docs/context/project_docs/wbs.md
 # Read relevant CLAUDE.md files
 cat app/core/CLAUDE.md
 ```
@@ -261,16 +261,16 @@ Point them to documentation in order:
 
 ```bash
 # Business context:
-cat ai_docs/context/core_docs/project_charter.md
+cat ai_docs/context/project_docs/project_charter.md
 
 # What we're building:
-cat ai_docs/context/core_docs/prd.md
+cat ai_docs/context/project_docs/prd.md
 
 # How it's built:
-cat ai_docs/context/core_docs/add.md
+cat ai_docs/context/project_docs/add.md
 
 # Work status:
-cat ai_docs/context/core_docs/wbs.md
+cat ai_docs/context/project_docs/wbs.md
 
 # Implementation details:
 find . -name "CLAUDE.md" -type f

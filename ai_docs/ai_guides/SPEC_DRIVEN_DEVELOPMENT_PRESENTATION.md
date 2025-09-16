@@ -110,7 +110,7 @@ The AI will ask about:
 - Resource constraints and timeline
 - Risk assessment
 
-Output: `ai_docs/context/core_docs/project_charter.md`
+Output: `ai_docs/context/project_docs/project_charter.md`
 
 ---SLIDE 8: Defining Requirements---
 
@@ -130,7 +130,7 @@ The consultation covers:
 - Non-functional requirements (performance, security)
 - Acceptance criteria for success
 
-Output: `ai_docs/context/core_docs/prd.md`
+Output: `ai_docs/context/project_docs/prd.md`
 
 ---SLIDE 9: Architecture Design---
 
@@ -150,7 +150,7 @@ Key decisions:
 - Integration patterns
 - Security architecture
 
-Output: `ai_docs/context/core_docs/add.md`
+Output: `ai_docs/context/project_docs/add.md`
 
 ---SLIDE 10: Work Breakdown---
 
@@ -169,7 +169,7 @@ Creates tasks with:
 - Logical grouping and sequencing
 - No time estimates (complexity matters more)
 
-Output: `ai_docs/context/core_docs/wbs.md`
+Output: `ai_docs/context/project_docs/wbs.md`
 
 ---SLIDE 11: Implementation Workflow---
 

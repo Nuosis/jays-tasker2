@@ -72,7 +72,7 @@ To create a Project Charter, use the `/project_charter` command. The AI will eng
 
 The consultation covers essential topics like target market, competitive landscape, resource constraints, and risk assessment. The AI asks follow-up questions to dive deeper into areas that need clarification. For example, if you mention cost reduction as an objective, it might ask about specific cost categories and reduction targets.
 
-The resulting document lives in `ai_docs/context/core_docs/project_charter.md`. It becomes the business foundation for all subsequent specifications.
+The resulting document lives in `ai_docs/context/project_docs/project_charter.md`. It becomes the business foundation for all subsequent specifications.
 
 #### Product Requirements: What to Build
 
@@ -82,7 +82,7 @@ Use the `/prd` command to start the PRD consultation. The AI builds on insights 
 
 The PRD consultation explores edge cases, error scenarios, and data requirements that developers often overlook. It helps you think through the full user experience, not just the happy path. The result is a comprehensive requirements document that guides implementation without constraining creativity.
 
-Your PRD lives in `ai_docs/context/core_docs/prd.md` and becomes the definitive source for what your system should do.
+Your PRD lives in `ai_docs/context/project_docs/prd.md` and becomes the definitive source for what your system should do.
 
 #### Architecture Design: How to Build
 
@@ -92,7 +92,7 @@ The `/architecture_design` command initiates a technical consultation that explo
 
 This consultation goes deep into technical details while maintaining focus on business requirements. If your PRD requires sub-second response times, the architecture consultation explores caching strategies, database optimization, and CDN usage. If you need to integrate with external systems, it discusses API patterns, error handling, and data synchronization.
 
-The ADD in `ai_docs/context/core_docs/add.md` becomes your technical blueprint, ensuring all developers understand the system architecture.
+The ADD in `ai_docs/context/project_docs/add.md` becomes your technical blueprint, ensuring all developers understand the system architecture.
 
 #### Work Breakdown: Tasks and Complexity
 
@@ -102,7 +102,7 @@ Use `/wbs` to create your initial task breakdown. The AI analyzes your PRD and A
 
 Each task receives a complexity rating of Low, Medium, or High. These ratings help you plan sprints, allocate resources, and identify risks. The WBS also captures dependencies between tasks, ensuring you build features in the right order.
 
-Your WBS in `ai_docs/context/core_docs/wbs.md` becomes a living document that tracks project progress.
+Your WBS in `ai_docs/context/project_docs/wbs.md` becomes a living document that tracks project progress.
 
 ### Development Phase
 
