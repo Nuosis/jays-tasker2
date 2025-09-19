@@ -192,7 +192,3 @@
     1) Review code and identify obvious issues (x1)
     2) Add sufficient logging to elucidate the problem in the logs. If that relevels a likely source, attempt to address. Attempt this cycle no more than 2 time
     3) Utilize the Error Solving MCP to resolve issue
-
-## SERVER
-- project is servwr in docker
-- use docker ps to verify server is running 
